@@ -121,10 +121,17 @@
         </div>
         <!-- End Main Section -->
         
+        <!-- Logout -->
+        <a href="<?php echo ROOTURL; ?>/users/logout" class="w-16 h-16 rounded-full absolute bottom-28 right-10 bg-red-600 text-white flex items-center justify-center hover:bg-red-500 transition-colors duration-300 ease-in-out">
+            <i class="fa-solid fa-arrow-right-from-bracket text-2xl font-bold"></i>
+        </a>
+
         <!-- Add new Wish -->
-        <a href="<?php echo ROOTURL; ?>/wishes/create" class="w-16 h-16 rounded-full absolute bottom-10 right-10 bg-violet-600 text-white flex items-center justify-center">
+        <a href="<?php echo ROOTURL; ?>/wishes/create" class="w-16 h-16 rounded-full absolute bottom-10 right-10 bg-violet-600 text-white flex items-center justify-center hover:bg-violet-500 transition-colors duration-300 ease-in-out">
             <i class="fa-regular fa-plus text-2xl font-bold"></i>
         </a>
+
+        
 
         <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
         <script>

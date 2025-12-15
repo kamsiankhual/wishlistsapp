@@ -8,8 +8,8 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
-    <div class="w-full h-screen flex items-center justify-center">
-        <div class="w-1/3 bg-gray-200 p-10 rounded-2xl flex flex-col space-y-5">
+    <div class="w-full h-screen flex items-center justify-center px-5">
+        <div class="md:w-1/3 w-full bg-gray-200 p-10 rounded-2xl flex flex-col space-y-5">
 
             <a href="<?php echo ROOTURL; ?>/wishes" class="text-sm font-semibold"><i class="fa-solid fa-arrow-left me-1"></i>Back</a>
 

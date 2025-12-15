@@ -6,11 +6,11 @@
     <title>Login Form</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="h-screen flex items-center justify-center">
+<body class="h-screen flex items-center justify-center px-5">
     <!-- we will show the flash message here -->
     <?php flash($sessionname="register_success"); ?>
 
-    <div class="w-1/4 bg-black rounded-xl flex flex-col space-y-16 overflow-hidden shadow-[5px_10px_3px_rgba(0,0,0,0.3)]">
+    <div class="md:w-1/4 w-full bg-black rounded-xl flex flex-col space-y-16 overflow-hidden shadow-[5px_10px_3px_rgba(0,0,0,0.3)]">
         <div class="w-full flex items-center justify-center pt-16">
             <h1 class="text-white text-xl font-semibold">Login</h1>
         </div>
